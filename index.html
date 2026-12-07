@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light only" />
+  <title>Ailoom Techno — Inauguration Invitation</title>
+
+  <!-- Open Graph / WhatsApp Link Preview Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="You're Invited: Ailoom Techno — Inauguration" />
+  <meta property="og:description" content="Join us on 15 December 2026, Sunday at 10:00 AM Onwards in Chagallu, Andhra Pradesh." />
+  <meta name="description" content="Official invitation to Ailoom Techno Inauguration on 15 December 2026 at Chagallu, Andhra Pradesh." />
+  <meta name="theme-color" content="#FAF7F0" />
+
+  <!-- Elegant Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* Force Light Theme Only */
+    :root {
+      color-scheme: light only;
+      --bg-cream: #faf7f0;
+      --bg-cream-deep: #f3ede0;
+      --surface-white: #ffffff;
+      --surface-ivory: #fcfaf5;
+      --blue-primary: #1b365d;
+      --blue-secondary: #2b4c7e;
+      --blue-soft: rgba(27, 54, 93, 0.06);
+      --gold-primary: #b88a36;
+      --gold-light: #d6b265;
+      --gold-soft: rgba(184, 138, 54, 0.12);
+      --gold-border: rgba(184, 138, 54, 0.35);
+      --text-main: #1f2937;
+      --text-muted: #5a6577;
+      --success-bg: #eef7f2;
+      --success-text: #1c6b45;
+      --success-border: #bfe3cf;
+      --shadow-card: 0 20px 50px -15px rgba(27, 54, 93, 0.12), 0 4px 16px -4px rgba(184, 138, 54, 0.08);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      background-color: var(--bg-cream);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(214, 178, 101, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 85% 90%, rgba(27, 54, 93, 0.08) 0%, transparent 45%);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 16px 12px 36px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    /* Main Invitation Card */
+    .invitation-wrapper {
+      width: 100%;
+      max-width: 540px;
+      background: var(--surface-white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      position: relative;
+      padding: 10px;
+      overflow: hidden;
+      animation: cardReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    /* Decorative Double Border */
+    .invitation-frame {
+      border: 1.5px solid var(--gold-border);
+      border-radius: 14px;
+      padding: 28px 20px 26px;
+      position: relative;
+      background:
+        linear-gradient(180deg, rgba(252, 250, 245, 0.9) 0%, #ffffff 28%, #ffffff 100%);
+    }
+
+    .invitation-frame::before {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgba(184, 138, 54, 0.18);
+      border-radius: 10px;
+      pointer-events: none;
+    }
+
+    /* Corner Filigree Ornaments (Lightweight SVG) */
+    .corner-ornament {
+      position: absolute;
+      width: 34px;
+      height: 34px;
+      color: var(--gold-primary);
+      opacity: 0.7;
+      pointer-events: none;
+    }
+    .corner-tl { top: 10px; left: 10px; }
+    .corner-tr { top: 10px; right: 10px; transform: scaleX(-1); }
+    .corner-bl { bottom: 10px; left: 10px; transform: scaleY(-1); }
+    .corner-br { bottom: 10px; right: 10px; transform: scale(-1); }
+
+    /* Reveal Animations */
+    @keyframes cardReveal {
+      from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-in {
+      opacity: 0;
+      animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+    .delay-4 { animation-delay: 0.4s; }
+    .delay-5 { animation-delay: 0.5s; }
+
+    /* Header / Hero Section */
+    .hero-header {
+      text-align: center;
+      padding: 6px 4px 4px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .host-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      background: var(--gold-soft);
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(184, 138, 54, 0.25);
+      margin-bottom: 16px;
+    }
+
+    .event-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(2.15rem, 8.5vw, 2.95rem);
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--blue-primary);
+      letter-spacing: -0.01em;
+      margin-bottom: 8px;
+    }
+
+    .event-subtitle {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+
+    /* Gold Divider */
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 18px auto;
+      max-width: 240px;
+    }
+    .divider-line {
+      height: 1px;
+      flex: 1;
+      background: linear-gradient(90deg, transparent, var(--gold-light), transparent);
+    }
+    .divider-gem {
+      width: 8px;
+      height: 8px;
+      background: var(--gold-primary);
+      transform: rotate(45deg);
+      border-radius: 1.5px;
+      flex-shrink: 0;
+    }
+
+    /* Event Key Details (Date, Time, Venue) */
+    .details-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 16px;
+      text-align: left;
+      position: relative;
+      z-index: 1;
+    }
+
+    .detail-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--surface-ivory);
+      border: 1px solid rgba(184, 138, 54, 0.22);
+      border-radius: var(--radius-md);
+      padding: 13px 15px;
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .detail-card:hover {
+      transform: translateY(-1px);
+      border-color: var(--gold-primary);
+      box-shadow: 0 6px 16px -8px rgba(27, 54, 93, 0.14);
+    }
+
+    .detail-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--blue-soft);
+      color: var(--blue-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid rgba(27, 54, 93, 0.08);
+    }
+
+    .detail-content {
+      min-width: 0;
+    }
+
+    .detail-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold-primary);
+      margin-bottom: 1px;
+    }
+
+    .detail-value {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--blue-primary);
+      word-break: break-word;
+    }
+
+    /* Section Headings */
+    .section-block {
+      margin-top: 26px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-heading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--blue-primary);
+      text-align: center;
+      margin-bottom: 12px;
+    }
+
+    .section-kicker {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      text-align: center;
+      margin-bottom: 2px;
+    }
+
+    /* Countdown Timer */
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .countdown-box {
+      background: linear-gradient(180deg, #ffffff 0%, var(--bg-cream) 100%);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      padding: 12px 4px;
+      text-align: center;
+      box-shadow: 0 4px 12px -6px rgba(27, 54, 93, 0.1);
+    }
+
+    .countdown-number {
+      display: block;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.85rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--blue-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .countdown-label {
+      display: block;
+      font-size: 0.66rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-top: 5px;
+    }
+
+    .countdown-live-msg {
+      display: none;
+      text-align: center;
+      padding: 14px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      color: var(--blue-primary);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    /* 3 Action Buttons */
+    .actions-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 22px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.18s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--blue-primary) 0%, var(--blue-secondary) 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 20px -6px rgba(27, 54, 93, 0.4);
+    }
+    .btn-primary:hover {
+      box-shadow: 0 10px 24px -6px rgba(27, 54, 93, 0.5);
+      transform: translateY(-1px);
+    }
+
+    .btn-gold-outline {
+      background: var(--surface-white);
+      color: var(--blue-primary);
+      border-color: var(--gold-primary);
+    }
+    .btn-gold-outline:hover {
+      background: var(--gold-soft);
+      transform: translateY(-1px);
+    }
+
+    .btn-soft {
+      background: var(--surface-ivory);
+      color: var(--blue-primary);
+      border-color: rgba(27, 54, 93, 0.2);
+    }
+    .btn-soft:hover {
+      background: var(--blue-soft);
+      border-color: var(--blue-primary);
+      transform: translateY(-1px);
+    }
+
+    /* About Section */
+    .about-card {
+      background: var(--surface-ivory);
+      border: 1px solid rgba(184, 138, 54, 0.22);
+      border-radius: var(--radius-md);
+      padding: 18px 18px;
+      text-align: center;
+    }
+
+    .about-text {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      line-height: 1.72;
+    }
+
+    /* RSVP Section */
+    .rsvp-card {
+      background: #ffffff;
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      padding: 20px 18px;
+      box-shadow: 0 8px 24px -14px rgba(27, 54, 93, 0.14);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+      text-align: left;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--blue-primary);
+      margin-bottom: 6px;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #e2dfd5;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      background-color: var(--surface-ivory);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--gold-primary);
+      background-color: #ffffff;
+      box-shadow: 0 0 0 3px rgba(184, 138, 54, 0.15);
+    }
+
+    .form-input::placeholder {
+      color: #9ca3af;
+    }
+
+    /* Segmented Yes / No Radio Cards */
+    .attendance-options {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .radio-pill {
+      position: relative;
+    }
+
+    .radio-pill input {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+
+    .radio-pill label {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 10px;
+      border: 1.5px solid #e2dfd5;
+      border-radius: var(--radius-sm);
+      background: var(--surface-ivory);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-align: center;
+      user-select: none;
+    }
+
+    .radio-pill input:checked + label {
+      border-color: var(--blue-primary);
+      background: var(--blue-soft);
+      color: var(--blue-primary);
+      box-shadow: 0 4px 10px -4px rgba(27, 54, 93, 0.18);
+    }
+
+    .radio-pill input:focus-visible + label {
+      outline: 2px solid var(--gold-primary);
+      outline-offset: 2px;
+    }
+
+    .form-error {
+      color: #b91c1c;
+      font-size: 0.8rem;
+      margin-top: 6px;
+      display: none;
+    }
+
+    /* RSVP Success State */
+    .rsvp-success {
+      display: none;
+      text-align: center;
+      padding: 18px 10px;
+      animation: fadeUp 0.45s ease both;
+    }
+
+    .success-badge {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--success-bg);
+      color: var(--success-text);
+      border: 1.5px solid var(--success-border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .success-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--blue-primary);
+      margin-bottom: 6px;
+    }
+
+    .success-sub {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .reset-link {
+      background: none;
+      border: none;
+      color: var(--gold-primary);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: underline;
+      cursor: pointer;
+      padding: 4px 8px;
+    }
+
+    /* Footer & Contact */
+    .invitation-footer {
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(184, 138, 54, 0.22);
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 16px;
+      margin-top: 8px;
+      font-size: 0.86rem;
+    }
+
+    .contact-link {
+      color: var(--blue-primary);
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: color 0.18s ease;
+    }
+
+    .contact-link:hover {
+      color: var(--gold-primary);
+    }
+
+    .footer-signoff {
+      margin-top: 12px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Calendar Choice Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(27, 54, 93, 0.35);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 16px;
+      z-index: 50;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      animation: fadeInBackdrop 0.2s ease forwards;
+    }
+
+    @keyframes fadeInBackdrop {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .modal-sheet {
+      width: 100%;
+      max-width: 420px;
+      background: #ffffff;
+      border: 1.5px solid var(--gold-border);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: 0 24px 48px -12px rgba(27, 54, 93, 0.25);
+      animation: slideUpSheet 0.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes slideUpSheet {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .modal-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--blue-primary);
+    }
+
+    .modal-close {
+      background: var(--surface-ivory);
+      border: 1px solid rgba(184, 138, 54, 0.25);
+      color: var(--text-muted);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-actions {
+      display: grid;
+      gap: 10px;
+    }
+
+    /* Responsive Enhancements for Larger Phones & Desktop */
+    @media (min-width: 480px) {
+      body {
+        padding: 28px 16px 48px;
+      }
+      .invitation-frame {
+        padding: 36px 32px 32px;
+      }
+      .actions-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .btn {
+        font-size: 0.85rem;
+        padding: 12px 10px;
+      }
+      .modal-backdrop {
+        align-items: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="invitation-wrapper" aria-label="Event Invitation">
+    <div class="invitation-frame">
+      <!-- Decorative Corner Ornaments -->
+      <svg class="corner-ornament corner-tl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="M2 30V6C2 3.8 3.8 2 6 2H30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M2 16C7.5 16 16 7.5 16 2" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="8" cy="8" r="2" fill="currentColor"/>
+      </svg>
+      <svg class="corner-ornament corner-tr" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="M2 30V6C2 3.8 3.8 2 6 2H30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M2 16C7.5 16 16 7.5 16 2" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="8" cy="8" r="2" fill="currentColor"/>
+      </svg>
+      <svg class="corner-ornament corner-bl" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="M2 30V6C2 3.8 3.8 2 6 2H30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M2 16C7.5 16 16 7.5 16 2" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="8" cy="8" r="2" fill="currentColor"/>
+      </svg>
+      <svg class="corner-ornament corner-br" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <path d="M2 30V6C2 3.8 3.8 2 6 2H30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M2 16C7.5 16 16 7.5 16 2" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="8" cy="8" r="2" fill="currentColor"/>
+      </svg>
+
+      <!-- HERO HEADER: Big Event Name + Clear Date, Time, Venue -->
+      <header class="hero-header animate-in delay-1">
+        <div class="host-eyebrow" id="host-badge">
+          <span>✦</span>
+          <span id="host-name-text">Ailoom Techno</span>
+          <span>✦</span>
+        </div>
+
+        <h1 class="event-title" id="event-name-text">Ailoom Techno — Inauguration</h1>
+        <p class="event-subtitle">Cordially invites you and your family to celebrate with us</p>
+
+        <div class="divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-gem"></span>
+          <span class="divider-line"></span>
+        </div>
+
+        <!-- Date, Time & Venue Cards -->
+        <div class="details-grid">
+          <div class="detail-card">
+            <div class="detail-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <div class="detail-content">
+              <div class="detail-label">Date</div>
+              <div class="detail-value" id="event-date-text">15 December 2026, Sunday</div>
+            </div>
+          </div>
+
+          <div class="detail-card">
+            <div class="detail-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <div class="detail-content">
+              <div class="detail-label">Time</div>
+              <div class="detail-value" id="event-time-text">10:00 AM Onwards</div>
+            </div>
+          </div>
+
+          <div class="detail-card">
+            <div class="detail-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="detail-content">
+              <div class="detail-label">Venue</div>
+              <div class="detail-value" id="event-venue-text">Chagallu, Andhra Pradesh</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- COUNTDOWN TIMER -->
+      <section class="section-block animate-in delay-2" aria-label="Event Countdown">
+        <span class="section-kicker">Save The Moment</span>
+        <h2 class="section-heading">Countdown to the Big Day</h2>
+
+        <div class="countdown-grid" id="countdown-grid">
+          <div class="countdown-box">
+            <span class="countdown-number" id="cd-days">00</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-number" id="cd-hours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-number" id="cd-mins">00</span>
+            <span class="countdown-label">Mins</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-number" id="cd-secs">00</span>
+            <span class="countdown-label">Secs</span>
+          </div>
+        </div>
+
+        <div class="countdown-live-msg" id="countdown-live-msg">
+          The celebration has begun! We look forward to welcoming you.
+        </div>
+      </section>
+
+      <!-- 3 ACTION BUTTONS -->
+      <section class="actions-grid animate-in delay-3" aria-label="Quick Actions">
+        <a id="directions-btn" class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Chagallu,+Andhra+Pradesh" target="_blank" rel="noopener noreferrer">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+          </svg>
+          <span>Get Directions</span>
+        </a>
+
+        <a id="call-btn" class="btn btn-gold-outline" href="tel:+918096208668">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Call Now</span>
+        </a>
+
+        <button type="button" id="calendar-btn" class="btn btn-soft">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+            <line x1="12" y1="14" x2="12" y2="18"></line>
+            <line x1="10" y1="16" x2="14" y2="16"></line>
+          </svg>
+          <span>Add to Calendar</span>
+        </button>
+      </section>
+
+      <!-- ABOUT THE EVENT -->
+      <section class="section-block animate-in delay-4" aria-label="About the Event">
+        <span class="section-kicker">Celebration</span>
+        <h2 class="section-heading">About the Event</h2>
+        <div class="about-card">
+          <p class="about-text">
+            We are delighted to invite you to the grand inauguration of <strong>Ailoom Techno</strong> in Chagallu.
+            This special morning marks the beginning of an exciting new journey in technology, innovation, and community growth.
+            Join us for the ribbon-cutting ceremony, warm conversations, and celebratory refreshments with friends and well-wishers.
+            Your gracious presence and blessings will make this milestone truly memorable!
+          </p>
+        </div>
+      </section>
+
+      <!-- RSVP FORM -->
+      <section class="section-block animate-in delay-5" aria-label="RSVP">
+        <span class="section-kicker">Kindly Confirm</span>
+        <h2 class="section-heading">RSVP</h2>
+
+        <div class="rsvp-card">
+          <form id="rsvp-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="guest-name">Your Name</label>
+              <input
+                type="text"
+                id="guest-name"
+                name="name"
+                class="form-input"
+                placeholder="Enter your full name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="guest-phone">Phone Number</label>
+              <input
+                type="tel"
+                id="guest-phone"
+                name="phone"
+                class="form-input"
+                placeholder="Enter your mobile number"
+                autocomplete="tel"
+                inputmode="tel"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <span class="form-label">Will you be attending?</span>
+              <div class="attendance-options">
+                <div class="radio-pill">
+                  <input type="radio" id="rsvp-yes" name="attending" value="Yes" checked />
+                  <label for="rsvp-yes">✓ Coming (Yes)</label>
+                </div>
+                <div class="radio-pill">
+                  <input type="radio" id="rsvp-no" name="attending" value="No" />
+                  <label for="rsvp-no">✕ Can't Make It (No)</label>
+                </div>
+              </div>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert"></p>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: 6px;">
+              Submit RSVP
+            </button>
+          </form>
+
+          <!-- Shown after form submit -->
+          <div class="rsvp-success" id="rsvp-success" aria-live="polite">
+            <div class="success-badge" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="success-title">Thank you, see you there!</h3>
+            <p class="success-sub" id="rsvp-summary-text">Your response has been recorded.</p>
+            <button type="button" class="reset-link" id="edit-rsvp-btn">Update response</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER / CONTACT -->
+      <footer class="invitation-footer">
+        <div class="detail-label" style="margin-bottom: 4px;">For Inquiries &amp; Assistance</div>
+        <div class="contact-row">
+          <a class="contact-link" id="footer-phone" href="tel:+918096208668">
+            <span>📞</span>
+            <span>8096208668</span>
+          </a>
+          <a class="contact-link" id="footer-email" href="mailto:ailoom9999@gmail.com">
+            <span>✉️</span>
+            <span>ailoom9999@gmail.com</span>
+          </a>
+        </div>
+        <p class="footer-signoff">Warm Regards, <strong id="footer-host">Ailoom Techno</strong></p>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Add to Calendar Sheet / Modal -->
+  <div class="modal-backdrop" id="calendar-modal" role="dialog" aria-modal="true" aria-labelledby="calendar-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h3 class="modal-title" id="calendar-modal-title">Add to Calendar</h3>
+        <button type="button" class="modal-close" id="close-calendar-modal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-actions">
+        <a id="google-cal-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+          Open in Google Calendar
+        </a>
+        <button type="button" id="download-ics-btn" class="btn btn-gold-outline">
+          Download .ics (Apple / Outlook)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * =========================================================
+     *  EVENT CONFIGURATION — Edit any detail here in seconds
+     * =========================================================
+     */
+    const EVENT_CONFIG = {
+      eventName: "Ailoom Techno — Inauguration",
+      hostName: "Ailoom Techno",
+      displayDate: "15 December 2026, Sunday",
+      displayTime: "10:00 AM Onwards",
+      venue: "Chagallu, Andhra Pradesh",
+      // ISO timestamp with +05:30 (IST) for accurate countdown & calendar
+      startIso: "2026-12-15T10:00:00+05:30",
+      endIso: "2026-12-15T14:00:00+05:30",
+      // Replace with exact Google Maps share URL when ready
+      googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Chagallu,+Andhra+Pradesh",
+      phone: "8096208668",
+      phoneIntl: "+918096208668",
+      email: "ailoom9999@gmail.com",
+      description:
+        "You are warmly invited to the inauguration of Ailoom Techno in Chagallu, Andhra Pradesh. Join us from 10:00 AM onwards!"
+    };
+
+    (function initInvitation() {
+      // Populate details from config
+      document.getElementById("host-name-text").textContent = EVENT_CONFIG.hostName;
+      document.getElementById("event-name-text").textContent = EVENT_CONFIG.eventName;
+      document.getElementById("event-date-text").textContent = EVENT_CONFIG.displayDate;
+      document.getElementById("event-time-text").textContent = EVENT_CONFIG.displayTime;
+      document.getElementById("event-venue-text").textContent = EVENT_CONFIG.venue;
+      document.getElementById("footer-host").textContent = EVENT_CONFIG.hostName;
+
+      document.getElementById("directions-btn").href = EVENT_CONFIG.googleMapsUrl;
+      document.getElementById("call-btn").href = "tel:" + EVENT_CONFIG.phoneIntl;
+      document.getElementById("footer-phone").href = "tel:" + EVENT_CONFIG.phoneIntl;
+      document.getElementById("footer-phone").querySelector("span:last-child").textContent = EVENT_CONFIG.phone;
+      document.getElementById("footer-email").href = "mailto:" + EVENT_CONFIG.email;
+      document.getElementById("footer-email").querySelector("span:last-child").textContent = EVENT_CONFIG.email;
+
+      // Countdown Timer
+      const targetTime = new Date(EVENT_CONFIG.startIso).getTime();
+      const daysEl = document.getElementById("cd-days");
+      const hoursEl = document.getElementById("cd-hours");
+      const minsEl = document.getElementById("cd-mins");
+      const secsEl = document.getElementById("cd-secs");
+      const gridEl = document.getElementById("countdown-grid");
+      const liveMsgEl = document.getElementById("countdown-live-msg");
+
+      const pad = (n) => String(n).padStart(2, "0");
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = targetTime - now;
+
+        if (diff <= 0) {
+          gridEl.style.display = "none";
+          liveMsgEl.style.display = "block";
+          return false;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        daysEl.textContent = pad(days);
+        hoursEl.textContent = pad(hours);
+        minsEl.textContent = pad(mins);
+        secsEl.textContent = pad(secs);
+        return true;
+      }
+
+      if (updateCountdown()) {
+        const timer = setInterval(() => {
+          if (!updateCountdown()) clearInterval(timer);
+        }, 1000);
+      }
+
+      // Add to Calendar Modal & Links
+      const calendarBtn = document.getElementById("calendar-btn");
+      const calendarModal = document.getElementById("calendar-modal");
+      const closeModalBtn = document.getElementById("close-calendar-modal");
+      const googleCalLink = document.getElementById("google-cal-link");
+      const downloadIcsBtn = document.getElementById("download-ics-btn");
+
+      function toCalUtc(isoString) {
+        return new Date(isoString).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
+      }
+
+      const startUtc = toCalUtc(EVENT_CONFIG.startIso);
+      const endUtc = toCalUtc(EVENT_CONFIG.endIso);
+
+      const gCalParams = new URLSearchParams({
+        action: "TEMPLATE",
+        text: EVENT_CONFIG.eventName,
+        dates: `${startUtc}/${endUtc}`,
+        details: EVENT_CONFIG.description,
+        location: EVENT_CONFIG.venue
+      });
+      googleCalLink.href = `https://calendar.google.com/calendar/render?${gCalParams.toString()}`;
+
+      downloadIcsBtn.addEventListener("click", () => {
+        const escapeIcs = (str) => str.replace(/\\/g, "\\\\").replace(/,/g, "\\,").replace(/;/g, "\\;").replace(/\n/g, "\\n");
+        const icsContent = [
+          "BEGIN:VCALENDAR",
+          "VERSION:2.0",
+          "PRODID:-//Ailoom Techno//Invitation//EN",
+          "CALSCALE:GREGORIAN",
+          "BEGIN:VEVENT",
+          `UID:ailoom-inauguration-${Date.now()}@ailoomtechno`,
+          `DTSTAMP:${toCalUtc(new Date().toISOString())}`,
+          `DTSTART:${startUtc}`,
+          `DTEND:${endUtc}`,
+          `SUMMARY:${escapeIcs(EVENT_CONFIG.eventName)}`,
+          `DESCRIPTION:${escapeIcs(EVENT_CONFIG.description)}`,
+          `LOCATION:${escapeIcs(EVENT_CONFIG.venue)}`,
+          "END:VEVENT",
+          "END:VCALENDAR"
+        ].join("\r\n");
+
+        const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = "ailoom-techno-inauguration.ics";
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        calendarModal.classList.remove("open");
+      });
+
+      calendarBtn.addEventListener("click", () => {
+        calendarModal.classList.add("open");
+      });
+
+      closeModalBtn.addEventListener("click", () => {
+        calendarModal.classList.remove("open");
+      });
+
+      calendarModal.addEventListener("click", (e) => {
+        if (e.target === calendarModal) {
+          calendarModal.classList.remove("open");
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && calendarModal.classList.contains("open")) {
+          calendarModal.classList.remove("open");
+        }
+      });
+
+      // RSVP Form Logic
+      const rsvpForm = document.getElementById("rsvp-form");
+      const rsvpSuccess = document.getElementById("rsvp-success");
+      const rsvpSummary = document.getElementById("rsvp-summary-text");
+      const formError = document.getElementById("form-error");
+      const editRsvpBtn = document.getElementById("edit-rsvp-btn");
+      const nameInput = document.getElementById("guest-name");
+      const phoneInput = document.getElementById("guest-phone");
+      const STORAGE_KEY = "ailoom_inauguration_rsvp_v1";
+
+      function showSuccessState(data) {
+        rsvpForm.style.display = "none";
+        rsvpSuccess.style.display = "block";
+        const statusText = data.attending === "Yes" ? "Attending (Yes)" : "Not Attending (No)";
+        rsvpSummary.textContent = `${data.name} (${data.phone}) — ${statusText}`;
+      }
+
+      // Restore saved RSVP if user revisits
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (parsed && parsed.name && parsed.phone) {
+            nameInput.value = parsed.name;
+            phoneInput.value = parsed.phone;
+            const radio = document.querySelector(`input[name="attending"][value="${parsed.attending}"]`);
+            if (radio) radio.checked = true;
+            showSuccessState(parsed);
+          }
+        }
+      } catch (_) {
+        // Ignore storage errors in restricted WebViews
+      }
+
+      rsvpForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        formError.style.display = "none";
+
+        const name = nameInput.value.trim();
+        const phone = phoneInput.value.trim();
+        const attendingEl = document.querySelector('input[name="attending"]:checked');
+        const attending = attendingEl ? attendingEl.value : "Yes";
+
+        if (name.length < 2) {
+          formError.textContent = "Please enter your name.";
+          formError.style.display = "block";
+          nameInput.focus();
+          return;
+        }
+
+        const digitsOnly = phone.replace(/\D/g, "");
+        if (digitsOnly.length < 10) {
+          formError.textContent = "Please enter a valid 10-digit phone number.";
+          formError.style.display = "block";
+          phoneInput.focus();
+          return;
+        }
+
+        const payload = { name, phone, attending, submittedAt: new Date().toISOString() };
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+        } catch (_) {
+          // Ignore storage errors
+        }
+
+        showSuccessState(payload);
+      });
+
+      editRsvpBtn.addEventListener("click", () => {
+        rsvpSuccess.style.display = "none";
+        rsvpForm.style.display = "block";
+      });
+    })();
+  </script>
+</body>
+</html>
